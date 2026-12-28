@@ -14,12 +14,14 @@
     color: #f5f5f5;
     font-family: "Noto Naskh Arabic", "Droid Arabic Naskh", Arial, Helvetica, sans-serif;
   }
+
+  /* ---------- MAIN SCREEN ---------- */
   .screen {
     position: relative;
     width: 100%;
     height: 100%;
-    padding: 18px 28px 20px 28px;
-    background: radial-gradient(circle at center, #1d1d1d 0%, #090909 100%);
+    padding: 8px 22px 10px 22px;
+    background: radial-gradient(circle at center, #1c1c1c 0%, #090909 100%);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -39,26 +41,48 @@
     font-weight: bold;
     z-index: 999;
   }
+  .top-ayat {
+    text-align: center;
+    padding: 0 70px 2px 70px;
+    border-bottom: 1px solid rgba(170, 142, 45, 0.25);
+  }
+  .ayat-ar {
+    font-size: 1.9vw;
+    font-weight: bold;
+    color: #86efac;
+    line-height: 1.25;
+  }
+  .ayat-ur {
+    font-size: 1.2vw;
+    color: #d1fae5;
+    line-height: 1.15;
+    margin-bottom: 2px;
+  }
   .title {
     text-align: center;
-    font-size: 3.1vw;
-    font-weight: 600;
-    letter-spacing: 0.5px;
+    font-size: 2.55vw;
+    font-weight: bold;
+    letter-spacing: 0.4px;
     color: #ffffff;
-    margin-bottom: 6px;
+    line-height: 1.15;
     cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 0 54px;
   }
   .edit-trigger {
     position: absolute;
-    top: 14px;
-    right: 20px;
+    top: 8px;
+    right: 16px;
     background: rgba(255, 255, 255, 0.08);
-    color: #9e9e9e;
-    border: 1px solid #333333;
+    color: #a3a3a3;
+    border: 1px solid #383838;
     border-radius: 8px;
-    padding: 6px 12px;
-    font-size: 1.3vw;
+    padding: 5px 10px;
+    font-size: 1.2vw;
     cursor: pointer;
+    z-index: 10;
   }
   .edit-trigger:hover, .edit-trigger:focus {
     background: #aa8e2d;
@@ -66,48 +90,66 @@
     border-color: #facc15;
     outline: none;
   }
+
   .middle-row {
     display: flex;
     align-items: center;
     justify-content: space-between;
     width: 100%;
     flex: 1;
-    max-height: 46%;
+    max-height: 41%;
+    margin: 2px 0;
   }
-  .side-info { width: 24%; text-align: center; }
+  .side-info { width: 22.5%; text-align: center; }
   .side-label {
-    font-size: 2.7vw;
+    font-size: 2.45vw;
     font-weight: bold;
     color: #e5e5e5;
-    margin-bottom: 8px;
-    line-height: 1.25;
+    margin-bottom: 5px;
+    line-height: 1.2;
   }
-  .side-time { font-size: 3.6vw; font-weight: bold; color: #ffffff; line-height: 1; }
+  .side-time {
+    font-size: 3.65vw;
+    font-weight: bold;
+    color: #ffffff;
+    line-height: 1;
+    white-space: nowrap;
+  }
   .ampm-vert {
     display: inline-block;
-    font-size: 0.34em;
+    font-size: 0.32em;
     font-weight: bold;
-    line-height: 0.95;
+    line-height: 0.92;
     vertical-align: middle;
-    margin-left: 5px;
+    margin-left: 4px;
     text-align: center;
   }
   .center-wrap {
-    width: 50%;
+    width: 53%;
     display: flex;
     flex-direction: column;
     align-items: center;
   }
   .clock-card {
     width: 100%;
-    background: linear-gradient(180deg, #aa8e2d 0%, #836a1a 100%);
-    border-radius: 18px;
-    padding: 12px 18px 10px 18px;
+    background: linear-gradient(180deg, #b39531 0%, #806716 100%);
+    border-radius: 16px;
+    padding: 8px 14px 7px 14px;
     text-align: center;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.55);
   }
-  .clock-main { display: flex; justify-content: center; align-items: center; line-height: 1; }
-  .clock-hm { font-size: 6.7vw; font-weight: bold; color: #ffffff; }
+  .clock-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 0.95;
+  }
+  .clock-hm {
+    font-size: 8.4vw;
+    font-weight: bold;
+    color: #ffffff;
+    white-space: nowrap;
+  }
   .clock-side {
     display: flex;
     flex-direction: column;
@@ -115,31 +157,100 @@
     margin-left: 8px;
     text-align: left;
   }
-  .clock-sec { font-size: 2.7vw; font-weight: bold; color: #f7ecc1; line-height: 1; }
-  .clock-ampm { font-size: 2.2vw; font-weight: bold; color: #f7ecc1; line-height: 1.05; margin-top: 2px; }
+  .clock-sec {
+    font-size: 3.15vw;
+    font-weight: bold;
+    color: #fef3c7;
+    line-height: 1;
+  }
+  .clock-ampm {
+    font-size: 2.5vw;
+    font-weight: bold;
+    color: #fef3c7;
+    line-height: 1.02;
+    margin-top: 2px;
+  }
   .clock-hijri {
-    font-size: 2.1vw;
+    font-size: 2.0vw;
     font-weight: bold;
     color: #ffffff;
-    margin-top: 6px;
-    line-height: 1.15;
+    margin-top: 4px;
+    line-height: 1.1;
   }
   .clock-date {
-    font-size: 1.65vw;
+    font-size: 1.45vw;
     color: #f8f1d5;
-    margin-top: 3px;
-    line-height: 1.15;
+    margin-top: 2px;
+    line-height: 1.1;
   }
   .countdown-bar {
     background-color: #161616;
-    border-radius: 0 0 14px 14px;
-    padding: 8px 26px;
-    font-size: 2.15vw;
+    border: 1px solid #2e2e2e;
+    border-top: none;
+    border-radius: 0 0 12px 12px;
+    padding: 4px 24px 5px 24px;
+    font-size: 1.95vw;
     font-weight: bold;
     color: #ffffff;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
     direction: rtl;
+    white-space: nowrap;
   }
+
+  /* ---------- SAHAR / IFTAR / TARAWEEH STRIP ---------- */
+  .roza-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(24, 24, 24, 0.94);
+    border: 1px solid #353535;
+    border-radius: 12px;
+    padding: 5px 16px;
+    margin: 2px 0 6px 0;
+  }
+  .roza-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+  }
+  .roza-lbl {
+    font-size: 1.65vw;
+    font-weight: bold;
+    color: #fcd34d;
+    margin-left: 8px;
+  }
+  .roza-time {
+    font-size: 2.15vw;
+    font-weight: bold;
+    color: #ffffff;
+    direction: ltr;
+  }
+  .roza-mid {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    white-space: nowrap;
+  }
+  .roza-cd {
+    font-size: 1.65vw;
+    font-weight: bold;
+    color: #86efac;
+    direction: rtl;
+  }
+  .taraweeh-pill {
+    display: none;
+    align-items: center;
+    background: rgba(170, 142, 45, 0.22);
+    border: 1px solid #aa8e2d;
+    border-radius: 8px;
+    padding: 2px 12px;
+    margin: 0 12px;
+  }
+  .taraweeh-pill.show { display: flex; }
+
+  /* ---------- 5 PRAYER CARDS ---------- */
   .prayers-row {
     display: flex;
     justify-content: space-between;
@@ -147,29 +258,205 @@
     height: 36%;
   }
   .prayer-card {
-    width: 18.8%;
-    background: rgba(20, 20, 20, 0.92);
-    border-radius: 16px;
-    padding: 10px 8px 14px 8px;
+    width: 19%;
+    background: rgba(20, 20, 20, 0.94);
+    border-radius: 14px;
+    padding: 6px 4px 10px 4px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
     text-align: center;
-    border: 1px solid #262626;
+    border: 1px solid #2b2b2b;
   }
   .prayer-card.active {
-    background: linear-gradient(180deg, #aa8e2d 0%, #836a1a 100%);
-    border-color: #c9ab41;
+    background: linear-gradient(180deg, #b39531 0%, #806716 100%);
+    border-color: #e5c65b;
   }
   .p-name {
-    font-size: 2.7vw;
+    font-size: 2.5vw;
     color: #f2f2f2;
     font-weight: bold;
-    line-height: 1.2;
+    line-height: 1.15;
   }
-  .p-azan { font-size: 3.05vw; font-weight: bold; color: #ffffff; line-height: 1.05; }
-  .p-iqamah { font-size: 3.45vw; font-weight: bold; color: #ffffff; line-height: 1.05; }
+  .p-azan {
+    font-size: 3.0vw;
+    font-weight: bold;
+    color: #e5e5e5;
+    line-height: 1.0;
+    white-space: nowrap;
+  }
+  .p-iqamah {
+    font-size: 4.3vw;
+    font-weight: bold;
+    color: #ffffff;
+    line-height: 1.0;
+    white-space: nowrap;
+  }
+
+  /* ---------- FULL-SCREEN ALERT OVERLAYS ---------- */
+  .alert-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, #1f2438 0%, #090b12 100%);
+    z-index: 50;
+    padding: 14px 22px 14px 22px;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .alert-overlay.open { display: flex; }
+  .alert-overlay.preview-top { z-index: 150; }
+  .alert-overlay.dua-theme {
+    background: radial-gradient(circle at center, #142a22 0%, #060d0a 100%);
+  }
+  .alert-overlay.silent-theme {
+    background: radial-gradient(circle at center, #2d1212 0%, #0b0505 100%);
+  }
+  .alert-top-title {
+    text-align: center;
+    font-size: 2.5vw;
+    font-weight: bold;
+    color: #f8f1d5;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .alert-center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 6px 20px;
+  }
+  .azan-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+  .azan-text {
+    font-size: 8.2vw;
+    font-weight: bold;
+    color: #ffffff;
+    margin: 0 3vw;
+    line-height: 1.15;
+  }
+  .azan-sub {
+    font-size: 2.6vw;
+    color: #facc15;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  .blink {
+    -webkit-animation: blinkAnim 1s linear infinite;
+    animation: blinkAnim 1s linear infinite;
+  }
+  @-webkit-keyframes blinkAnim {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0.18; }
+  }
+  @keyframes blinkAnim {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0.18; }
+  }
+  .dome-svg {
+    width: 10.5vw;
+    height: 10.5vw;
+    fill: #ffffff;
+  }
+  .cd-label {
+    font-size: 5.0vw;
+    font-weight: bold;
+    color: #facc15;
+    line-height: 1.15;
+    margin-bottom: 6px;
+  }
+  .cd-timer {
+    font-size: 18.5vw;
+    font-weight: bold;
+    color: #ffffff;
+    line-height: 0.95;
+    letter-spacing: 0.02em;
+    direction: ltr;
+  }
+  .silent-ur {
+    font-size: 4.5vw;
+    font-weight: bold;
+    color: #fef08a;
+    margin-top: 14px;
+    line-height: 1.25;
+  }
+  .silent-en {
+    font-size: 2.6vw;
+    font-weight: bold;
+    color: #ffffff;
+    margin-top: 10px;
+  }
+  .dua-head {
+    font-size: 3.3vw;
+    font-weight: bold;
+    color: #facc15;
+    margin-bottom: 10px;
+  }
+  .dua-box {
+    width: 94%;
+    background: rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(134, 239, 172, 0.35);
+    border-radius: 14px;
+    padding: 12px 20px;
+    margin: 7px 0;
+  }
+  .dua-ar {
+    font-size: 3.2vw;
+    font-weight: bold;
+    color: #ffffff;
+    line-height: 1.45;
+  }
+  .dua-ur {
+    font-size: 1.75vw;
+    color: #bbf7d0;
+    margin-top: 6px;
+    line-height: 1.3;
+  }
+  .preview-hint {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    font-size: 1.3vw;
+    background: rgba(0, 0, 0, 0.7);
+    color: #facc15;
+    border: 1px solid #facc15;
+    border-radius: 8px;
+    padding: 4px 12px;
+  }
+
+  /* Compact bottom strip inside alert overlays */
+  .alert-bottom {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-top: 8px;
+  }
+  .ab-card {
+    width: 19%;
+    text-align: center;
+    padding: 6px 4px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(0, 0, 0, 0.35);
+  }
+  .ab-card.active {
+    background: linear-gradient(180deg, #b39531 0%, #806716 100%);
+    border-color: #facc15;
+  }
+  .ab-az { font-size: 2.35vw; font-weight: bold; color: #e5e5e5; line-height: 1.05; white-space: nowrap; }
+  .ab-iq { font-size: 2.85vw; font-weight: bold; color: #ffffff; line-height: 1.05; white-space: nowrap; }
 
   /* ---------- TV REMOTE EDITOR OVERLAY ---------- */
   .modal-backdrop {
@@ -179,14 +466,12 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.9);
+    background: rgba(0, 0, 0, 0.92);
     z-index: 100;
-    padding: 2% 2.5%;
+    padding: 1.8% 2.2%;
   }
-  .modal-backdrop.open {
-    display: flex;
-    flex-direction: column;
-  }
+  .modal-backdrop.open { display: flex; flex-direction: column; }
+  .modal-backdrop.sub-layer { z-index: 120; }
   .modal-box {
     width: 100%;
     height: 100%;
@@ -206,7 +491,37 @@
     padding-bottom: 6px;
   }
   .modal-title { font-size: 1.9vw; font-weight: bold; color: #facc15; }
-  .modal-hint { font-size: 1.15vw; color: #b5b5b5; }
+  .tab-bar { display: flex; }
+  .tab-btn {
+    background: #242424;
+    color: #d4d4d4;
+    border: 2px solid #3f3f3f;
+    border-radius: 8px;
+    font-size: 1.35vw;
+    font-weight: bold;
+    padding: 5px 14px;
+    margin-left: 8px;
+    cursor: pointer;
+  }
+  .tab-btn.active {
+    background: #aa8e2d;
+    border-color: #facc15;
+    color: #ffffff;
+  }
+  .tab-btn:focus, .tab-btn:hover {
+    border-color: #facc15;
+    outline: none;
+    background: #78621c;
+    color: #ffffff;
+  }
+  .tab-panel {
+    display: none;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 6px 0;
+  }
+  .tab-panel.active { display: flex; }
   .modal-cols {
     display: flex;
     align-items: center;
@@ -215,52 +530,49 @@
     color: #aaaaaa;
     font-weight: bold;
   }
-  .modal-body {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-around;
-  }
   .m-row {
     display: flex;
     align-items: center;
+    justify-content: space-between;
     background: #1e1e1e;
     border: 1px solid #2c2c2c;
-    border-radius: 8px;
-    padding: 4px 8px;
+    border-radius: 9px;
+    padding: 6px 10px;
   }
-  .col-name { width: 12%; font-size: 1.65vw; font-weight: bold; color: #ffffff; }
+  .col-name { width: 14%; font-size: 1.65vw; font-weight: bold; color: #ffffff; }
   .col-time {
-    width: 38.5%;
+    width: 37%;
     display: flex;
     align-items: center;
     justify-content: center;
   }
-  .col-auto { width: 11%; text-align: right; }
+  .col-auto { width: 12%; text-align: right; }
   .m-val {
     min-width: 9.2vw;
     text-align: center;
     font-size: 1.65vw;
     font-weight: bold;
     color: #ffffff;
-    padding: 2px 5px;
+    padding: 2px 6px;
     border-radius: 6px;
+    white-space: nowrap;
   }
   .m-val.manual {
     color: #facc15;
-    background: rgba(170, 142, 45, 0.22);
+    background: rgba(170, 142, 45, 0.24);
   }
   .tv-btn {
     background: #2b2b2b;
     color: #ffffff;
-    border: 2px solid #444444;
+    border: 2px solid #4a4a4a;
     border-radius: 7px;
     font-size: 1.3vw;
     font-weight: bold;
-    padding: 4px 8px;
+    padding: 5px 9px;
     margin: 0 3px;
-    min-width: 3.3vw;
+    min-width: 3.4vw;
     cursor: pointer;
+    white-space: nowrap;
   }
   .tv-btn:hover, .tv-btn:focus {
     background: #aa8e2d;
@@ -272,8 +584,8 @@
     background: #242c37;
     border-color: #3f5168;
     font-size: 1.25vw;
-    padding: 4px 9px;
-    min-width: 6vw;
+    padding: 5px 10px;
+    min-width: 6.2vw;
   }
   .tv-btn-save {
     background: #14532d;
@@ -285,7 +597,13 @@
     background: #5c1c1c;
     border-color: #ef4444;
     padding: 7px 16px;
-    font-size: 1.4vw;
+    font-size: 1.38vw;
+  }
+  .tv-btn-accent {
+    background: #1e3a5f;
+    border-color: #60a5fa;
+    padding: 6px 14px;
+    font-size: 1.35vw;
   }
   .modal-foot {
     display: flex;
@@ -295,18 +613,95 @@
     padding-top: 8px;
   }
   .storage-note { font-size: 1.15vw; color: #b5b5b5; text-align: center; }
+
+  /* ---------- SUB-MODALS (RENAME / DATE-TIME) ---------- */
+  .rename-input {
+    width: 100%;
+    font-size: 2.3vw;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 10px;
+    border: 2px solid #aa8e2d;
+    background: #0d0d0d;
+    color: #ffffff;
+    text-align: center;
+  }
+  .rename-input:focus { border-color: #facc15; outline: none; }
+  .kb-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 4px 0;
+  }
+  .kb-btn {
+    background: #282828;
+    color: #ffffff;
+    border: 2px solid #484848;
+    border-radius: 7px;
+    font-size: 1.6vw;
+    font-weight: bold;
+    padding: 7px 0;
+    margin: 0 3px;
+    min-width: 5.5vw;
+    cursor: pointer;
+  }
+  .kb-btn.wide { min-width: 11vw; padding: 7px 12px; font-size: 1.35vw; }
+  .kb-btn:hover, .kb-btn:focus {
+    background: #aa8e2d;
+    border-color: #facc15;
+    outline: none;
+  }
+  .dt-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 0;
+  }
+  .dt-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 8px 0;
+  }
+  .dt-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #1f1f1f;
+    border: 1px solid #383838;
+    border-radius: 10px;
+    padding: 8px 14px;
+    margin: 0 8px;
+    min-width: 11vw;
+  }
+  .dt-lbl { font-size: 1.2vw; color: #a3a3a3; margin-bottom: 4px; }
+  .dt-num { font-size: 2.5vw; font-weight: bold; color: #facc15; margin: 4px 0; }
+  .dt-preview {
+    font-size: 2.1vw;
+    font-weight: bold;
+    color: #86efac;
+    margin-top: 8px;
+  }
 </style>
 </head>
 <body>
 <noscript>
   <div class="nojs-warn">
-    JavaScript is disabled in Android HTML Viewer. Open this file in your TV Browser app instead (file:///sdcard/Download/masjid_display.html).
+    JavaScript is disabled in HTML Viewer. Install the Masjid Display APK or open this file in your TV Browser.
   </div>
 </noscript>
 
+<!-- MAIN PRAYER DISPLAY -->
 <div class="screen">
   <button type="button" class="edit-trigger" id="open-edit-btn" onclick="openModal()">&#9881; Edit</button>
-  <div class="title" onclick="openModal()">Masjid-e-Baba Aadam - NANDED</div>
+
+  <div class="top-ayat" id="top-ayat">
+    <div class="ayat-ar" dir="rtl">&#1573;&#1616;&#1606;&#1617;&#1614; &#1575;&#1604;&#1589;&#1617;&#1614;&#1604;&#1614;&#1575;&#1577;&#1614; &#1603;&#1614;&#1575;&#1606;&#1614;&#1578;&#1618; &#1593;&#1614;&#1604;&#1614;&#1609; &#1575;&#1604;&#1618;&#1605;&#1615;&#1572;&#1618;&#1605;&#1616;&#1606;&#1616;&#1610;&#1606;&#1614; &#1603;&#1616;&#1578;&#1614;&#1575;&#1576;&#1611;&#1575; &#1605;&#1617;&#1614;&#1608;&#1618;&#1602;&#1615;&#1608;&#1578;&#1611;&#1575;</div>
+    <div class="ayat-ur" dir="rtl">&#1576;&#1740;&#1588;&#1705; &#1606;&#1605;&#1575;&#1586; &#1605;&#1608;&#1605;&#1606;&#1608;&#1722; &#1662;&#1585; &#1601;&#1585;&#1590; &#1729;&#1746; &#1575;&#1662;&#1606;&#1746; &#1605;&#1602;&#1585;&#1585;&#1729; &#1608;&#1602;&#1578;&#1608;&#1722; &#1605;&#1740;&#1722;</div>
+  </div>
+
+  <div class="title" id="masjid-title" onclick="openModal()">Masjid-e-Baba Aadam - NANDED</div>
 
   <div class="middle-row">
     <div class="side-info">
@@ -332,6 +727,27 @@
     <div class="side-info">
       <div class="side-label" dir="rtl">&#1580;&#1605;&#1593;&#1729;</div>
       <div class="side-time" id="jumua-time">--:--</div>
+    </div>
+  </div>
+
+  <!-- ALWAYS-ON SAHAR END / IFTAR + RAMADAN-ONLY TARAWEEH -->
+  <div class="roza-strip">
+    <div class="roza-item" dir="rtl">
+      <span class="roza-lbl">&#1587;&#1581;&#1585; &#1582;&#1578;&#1605;</span>
+      <span class="roza-time" id="sahar-time">--:--</span>
+    </div>
+
+    <div class="roza-mid">
+      <div class="roza-cd" id="roza-countdown">--</div>
+      <div class="taraweeh-pill" id="taraweeh-pill" dir="rtl">
+        <span class="roza-lbl">&#1578;&#1585;&#1575;&#1608;&#1740;&#1581;</span>
+        <span class="roza-time" id="taraweeh-time">--:--</span>
+      </div>
+    </div>
+
+    <div class="roza-item" dir="rtl">
+      <span class="roza-lbl">&#1575;&#1601;&#1591;&#1575;&#1585;</span>
+      <span class="roza-time" id="iftar-time">--:--</span>
     </div>
   </div>
 
@@ -364,23 +780,91 @@
   </div>
 </div>
 
-<!-- ON-SCREEN REMOTE EDITOR -->
+<!-- FULL-SCREEN ALERT OVERLAY (AZAAN / COUNTDOWN / SILENT / SAHAR DUA / IFTAR DUA) -->
+<div class="alert-overlay" id="alert-overlay" onclick="closePreviewIfActive()">
+  <div class="preview-hint" id="preview-hint" style="display:none;">Preview (press OK/Back to close)</div>
+  <div class="alert-top-title" id="alert-masjid-title">Masjid-e-Baba Aadam - NANDED</div>
+
+  <!-- AZAAN ALERT -->
+  <div class="alert-center" id="pane-azan" style="display:none;">
+    <div class="azan-wrap">
+      <svg class="dome-svg" viewBox="0 0 100 100"><path d="M50 8c-2 4-5 6-5 10 0 3 2 5 5 5-4 0-7-3-7-7 0-3 2-6 7-8zm0 18c-8 10-28 22-30 42h60C78 48 58 36 50 26zM14 72h72v10H14z"/></svg>
+      <div class="azan-text blink" id="alert-azan-text">&#1575;&#1584;&#1575;&#1606;</div>
+      <svg class="dome-svg" viewBox="0 0 100 100"><path d="M50 8c-2 4-5 6-5 10 0 3 2 5 5 5-4 0-7-3-7-7 0-3 2-6 7-8zm0 18c-8 10-28 22-30 42h60C78 48 58 36 50 26zM14 72h72v10H14z"/></svg>
+    </div>
+    <div class="azan-sub blink" id="alert-azan-sub">Al-Athan</div>
+  </div>
+
+  <!-- BIG IQAMAH COUNTDOWN -->
+  <div class="alert-center" id="pane-countdown" style="display:none;">
+    <div class="cd-label" id="alert-cd-label" dir="rtl">&#1575;&#1602;&#1575;&#1605;&#1578; &#1605;&#1740;&#1722;</div>
+    <div class="cd-timer" id="alert-cd-timer">00:00</div>
+  </div>
+
+  <!-- JAMAAT PHONE SILENT NOTICE -->
+  <div class="alert-center" id="pane-silent" style="display:none;">
+    <svg width="110" height="110" viewBox="0 0 100 100">
+      <rect x="30" y="12" width="40" height="76" rx="8" fill="none" stroke="#ffffff" stroke-width="5"/>
+      <circle cx="50" cy="78" r="3.5" fill="#ffffff"/>
+      <line x1="16" y1="16" x2="84" y2="84" stroke="#ef4444" stroke-width="8" stroke-linecap="round"/>
+    </svg>
+    <div class="silent-ur" dir="rtl">&#1575;&#1662;&#1606;&#1575; &#1605;&#1608;&#1576;&#1575;&#1574;&#1604; &#1601;&#1608;&#1606; &#1576;&#1606;&#1583; &#1740;&#1575; &#1587;&#1575;&#1574;&#1604;&#1606;&#1657; &#1705;&#1585; &#1604;&#1740;&#1722;</div>
+    <div class="silent-en">Please Turn Off or Silent Your Mobile Phone</div>
+  </div>
+
+  <!-- SAHAR END DUA -->
+  <div class="alert-center" id="pane-sahar" style="display:none;">
+    <div class="dua-head" dir="rtl">&#1587;&#1581;&#1585; &#1705;&#1575; &#1608;&#1602;&#1578; &#1582;&#1578;&#1605; &#1729;&#1608; &#1711;&#1740;&#1575; &bull; &#1606;&#1740;&#1578;&#1616; &#1585;&#1608;&#1586;&#1729;</div>
+    <div class="dua-box" dir="rtl">
+      <div class="dua-ar" id="sahar-dua-ar">&#1606;&#1614;&#1608;&#1614;&#1610;&#1618;&#1578;&#1615; &#1571;&#1614;&#1606;&#1618; &#1571;&#1614;&#1589;&#1615;&#1608;&#1605;&#1614; &#1594;&#1614;&#1583;&#1611;&#1575; &#1604;&#1616;&#1604;&#1617;&#1648;&#1607;&#1616; &#1578;&#1614;&#1593;&#1614;&#1575;&#1604;&#1648;&#1609; &#1605;&#1616;&#1606;&#1618; &#1589;&#1614;&#1608;&#1618;&#1605;&#1616; &#1585;&#1614;&#1605;&#1614;&#1590;&#1614;&#1575;&#1606;&#1614;</div>
+      <div class="dua-ur" id="sahar-dua-ur">&#1605;&#1740;&#1722; &#1606;&#1746; &#1705;&#1604; &#1575;&#1604;&#1604;&#1729; &#1578;&#1593;&#1575;&#1604;&#1740;&#1648; &#1705;&#1746; &#1604;&#1740;&#1746; &#1585;&#1605;&#1590;&#1575;&#1606; &#1705;&#1746; &#1585;&#1608;&#1586;&#1746; &#1705;&#1740; &#1606;&#1740;&#1578; &#1705;&#1740;</div>
+    </div>
+  </div>
+
+  <!-- IFTAR DUA -->
+  <div class="alert-center" id="pane-iftar" style="display:none;">
+    <div class="dua-head" dir="rtl">&#1575;&#1601;&#1591;&#1575;&#1585; &#1705;&#1575; &#1608;&#1602;&#1578; &#1729;&#1608; &#1711;&#1740;&#1575; &bull; &#1583;&#1593;&#1575;&#1574;&#1746; &#1575;&#1601;&#1591;&#1575;&#1585;</div>
+    <div class="dua-box" dir="rtl">
+      <div class="dua-ar">&#1575;&#1614;&#1604;&#1604;&#1617;&#1648;&#1607;&#1615;&#1605;&#1617;&#1614; &#1604;&#1614;&#1603;&#1614; &#1589;&#1615;&#1605;&#1618;&#1578;&#1615; &#1608;&#1614;&#1576;&#1616;&#1603;&#1614; &#1570;&#1605;&#1614;&#1606;&#1618;&#1578;&#1615; &#1608;&#1614;&#1593;&#1614;&#1604;&#1614;&#1610;&#1618;&#1603;&#1614; &#1578;&#1614;&#1608;&#1614;&#1603;&#1617;&#1614;&#1604;&#1618;&#1578;&#1615; &#1608;&#1614;&#1593;&#1614;&#1604;&#1648;&#1609; &#1585;&#1616;&#1586;&#1618;&#1602;&#1616;&#1603;&#1614; &#1571;&#1614;&#1601;&#1618;&#1591;&#1614;&#1585;&#1618;&#1578;&#1615;</div>
+      <div class="dua-ur">&#1575;&#1746; &#1575;&#1604;&#1604;&#1729;! &#1605;&#1740;&#1722; &#1606;&#1746; &#1578;&#1740;&#1585;&#1746; &#1604;&#1740;&#1746; &#1585;&#1608;&#1586;&#1729; &#1585;&#1705;&#1726;&#1575;&#1548; &#1578;&#1580;&#1726; &#1662;&#1585; &#1575;&#1740;&#1605;&#1575;&#1606; &#1604;&#1575;&#1740;&#1575;&#1548; &#1578;&#1580;&#1726; &#1662;&#1585; &#1576;&#1726;&#1585;&#1608;&#1587;&#1729; &#1705;&#1740;&#1575; &#1575;&#1608;&#1585; &#1578;&#1740;&#1585;&#1746; &#1585;&#1586;&#1602; &#1587;&#1746; &#1575;&#1601;&#1591;&#1575;&#1585; &#1705;&#1740;&#1575;</div>
+    </div>
+    <div class="dua-box" dir="rtl">
+      <div class="dua-ar">&#1584;&#1614;&#1607;&#1614;&#1576;&#1614; &#1575;&#1604;&#1592;&#1617;&#1614;&#1605;&#1614;&#1571;&#1615; &#1608;&#1614;&#1575;&#1576;&#1618;&#1578;&#1614;&#1604;&#1617;&#1614;&#1578;&#1616; &#1575;&#1604;&#1618;&#1593;&#1615;&#1585;&#1615;&#1608;&#1602;&#1615; &#1608;&#1614;&#1579;&#1614;&#1576;&#1614;&#1578;&#1614; &#1575;&#1604;&#1618;&#1571;&#1614;&#1580;&#1618;&#1585;&#1615; &#1573;&#1616;&#1606;&#1618; &#1588;&#1614;&#1575;&#1569;&#1614; &#1575;&#1604;&#1604;&#1617;&#1648;&#1607;&#1615;</div>
+      <div class="dua-ur">&#1662;&#1740;&#1575;&#1587; &#1582;&#1578;&#1605; &#1729;&#1608; &#1711;&#1574;&#1740;&#1548; &#1585;&#1711;&#1740;&#1722; &#1578;&#1585; &#1729;&#1608; &#1711;&#1574;&#1740;&#1722; &#1575;&#1608;&#1585; &#1585;&#1608;&#1586;&#1746; &#1705;&#1575; &#1579;&#1608;&#1575;&#1576; &#1575;&#1606; &#1588;&#1575;&#1569; &#1575;&#1604;&#1604;&#1729; &#1579;&#1575;&#1576;&#1578; &#1729;&#1608; &#1711;&#1740;&#1575;</div>
+    </div>
+  </div>
+
+  <div class="alert-bottom">
+    <div class="ab-card" id="ab-fajr"><div class="ab-az" id="ab-az-fajr">--:--</div><div class="ab-iq" id="ab-iq-fajr">--:--</div></div>
+    <div class="ab-card" id="ab-dhuhr"><div class="ab-az" id="ab-az-dhuhr">--:--</div><div class="ab-iq" id="ab-iq-dhuhr">--:--</div></div>
+    <div class="ab-card" id="ab-asr"><div class="ab-az" id="ab-az-asr">--:--</div><div class="ab-iq" id="ab-iq-asr">--:--</div></div>
+    <div class="ab-card" id="ab-maghrib"><div class="ab-az" id="ab-az-maghrib">--:--</div><div class="ab-iq" id="ab-iq-maghrib">--:--</div></div>
+    <div class="ab-card" id="ab-isha"><div class="ab-az" id="ab-az-isha">--:--</div><div class="ab-iq" id="ab-iq-isha">--:--</div></div>
+  </div>
+</div>
+
+<!-- ON-SCREEN TV REMOTE EDITOR -->
 <div class="modal-backdrop" id="edit-modal">
   <div class="modal-box">
     <div class="modal-head">
-      <div class="modal-title">Edit Azaan, Jamaat &amp; Hijri Date</div>
-      <div class="modal-hint">Arrows / Pointer + OK &bull; Gold = Manual &bull; White = Auto</div>
+      <div class="modal-title">Masjid Display Settings</div>
+      <div class="tab-bar" data-tab="all" data-row="0">
+        <button type="button" class="tab-btn active" id="tab-btn-prayers" onclick="switchTab('prayers')">Prayers</button>
+        <button type="button" class="tab-btn" id="tab-btn-ramadan" onclick="switchTab('ramadan')">Ramadan &amp; Hijri</button>
+        <button type="button" class="tab-btn" id="tab-btn-system" onclick="switchTab('system')">TV &amp; Sound</button>
+      </div>
     </div>
 
-    <div class="modal-cols">
-      <div class="col-name">Prayer</div>
-      <div class="col-time">Azaan Time</div>
-      <div class="col-time">Jamaat Time</div>
-      <div class="col-auto">Reset</div>
-    </div>
+    <!-- TAB 1: PRAYERS -->
+    <div class="tab-panel active" id="tab-prayers">
+      <div class="modal-cols">
+        <div class="col-name">Prayer</div>
+        <div class="col-time">Azaan Time</div>
+        <div class="col-time">Jamaat Time</div>
+        <div class="col-auto">Reset</div>
+      </div>
 
-    <div class="modal-body" id="modal-rows">
-      <div class="m-row" data-grid-row="0">
+      <div class="m-row" data-tab="prayers" data-row="1">
         <div class="col-name">&#1601;&#1580;&#1585;</div>
         <div class="col-time">
           <button type="button" class="tv-btn" onclick="adjustTime('fajr','azan',-5)">-5</button>
@@ -399,7 +883,7 @@
         <div class="col-auto"><button type="button" class="tv-btn tv-btn-auto" onclick="resetPrayer('fajr')">Auto</button></div>
       </div>
 
-      <div class="m-row" data-grid-row="1">
+      <div class="m-row" data-tab="prayers" data-row="2">
         <div class="col-name">&#1592;&#1729;&#1585;</div>
         <div class="col-time">
           <button type="button" class="tv-btn" onclick="adjustTime('dhuhr','azan',-5)">-5</button>
@@ -418,7 +902,7 @@
         <div class="col-auto"><button type="button" class="tv-btn tv-btn-auto" onclick="resetPrayer('dhuhr')">Auto</button></div>
       </div>
 
-      <div class="m-row" data-grid-row="2">
+      <div class="m-row" data-tab="prayers" data-row="3">
         <div class="col-name">&#1593;&#1589;&#1585;</div>
         <div class="col-time">
           <button type="button" class="tv-btn" onclick="adjustTime('asr','azan',-5)">-5</button>
@@ -437,7 +921,7 @@
         <div class="col-auto"><button type="button" class="tv-btn tv-btn-auto" onclick="resetPrayer('asr')">Auto</button></div>
       </div>
 
-      <div class="m-row" data-grid-row="3">
+      <div class="m-row" data-tab="prayers" data-row="4">
         <div class="col-name">&#1605;&#1594;&#1585;&#1576;</div>
         <div class="col-time">
           <button type="button" class="tv-btn" onclick="adjustTime('maghrib','azan',-5)">-5</button>
@@ -456,7 +940,7 @@
         <div class="col-auto"><button type="button" class="tv-btn tv-btn-auto" onclick="resetPrayer('maghrib')">Auto</button></div>
       </div>
 
-      <div class="m-row" data-grid-row="4">
+      <div class="m-row" data-tab="prayers" data-row="5">
         <div class="col-name">&#1593;&#1588;&#1575;&#1569;</div>
         <div class="col-time">
           <button type="button" class="tv-btn" onclick="adjustTime('isha','azan',-5)">-5</button>
@@ -475,7 +959,7 @@
         <div class="col-auto"><button type="button" class="tv-btn tv-btn-auto" onclick="resetPrayer('isha')">Auto</button></div>
       </div>
 
-      <div class="m-row" data-grid-row="5">
+      <div class="m-row" data-tab="prayers" data-row="6">
         <div class="col-name">&#1580;&#1605;&#1593;&#1729;</div>
         <div class="col-time">
           <button type="button" class="tv-btn" onclick="adjustTime('jumua','single',-5)">-5</button>
@@ -484,45 +968,210 @@
           <button type="button" class="tv-btn" onclick="adjustTime('jumua','single',1)">+1</button>
           <button type="button" class="tv-btn" onclick="adjustTime('jumua','single',5)">+5</button>
         </div>
-        <div class="col-time" style="color:#888888; font-size:1.25vw;">Friday Jamaat Time</div>
+        <div class="col-time" style="color:#9a9a9a; font-size:1.25vw;">Friday Jamaat Time</div>
         <div class="col-auto"><button type="button" class="tv-btn tv-btn-auto" onclick="resetPrayer('jumua')">Auto</button></div>
       </div>
+    </div>
 
-      <div class="m-row" data-grid-row="6">
-        <div class="col-name">Hijri</div>
-        <div class="col-time">
+    <!-- TAB 2: RAMADAN & HIJRI -->
+    <div class="tab-panel" id="tab-ramadan">
+      <div class="m-row" data-tab="ramadan" data-row="1">
+        <div class="col-name">&#1587;&#1581;&#1585; &#1582;&#1578;&#1605;</div>
+        <div class="col-time" style="width:55%;">
+          <button type="button" class="tv-btn" onclick="adjustTime('sahar','single',-5)">-5</button>
+          <button type="button" class="tv-btn" onclick="adjustTime('sahar','single',-1)">-1</button>
+          <span class="m-val" id="ed-sahar">--:--</span>
+          <button type="button" class="tv-btn" onclick="adjustTime('sahar','single',1)">+1</button>
+          <button type="button" class="tv-btn" onclick="adjustTime('sahar','single',5)">+5</button>
+        </div>
+        <div class="col-auto"><button type="button" class="tv-btn tv-btn-auto" onclick="resetPrayer('sahar')">Auto</button></div>
+      </div>
+
+      <div class="m-row" data-tab="ramadan" data-row="2">
+        <div class="col-name">&#1575;&#1601;&#1591;&#1575;&#1585;</div>
+        <div class="col-time" style="width:55%;">
+          <button type="button" class="tv-btn" onclick="adjustTime('iftar','single',-5)">-5</button>
+          <button type="button" class="tv-btn" onclick="adjustTime('iftar','single',-1)">-1</button>
+          <span class="m-val" id="ed-iftar">--:--</span>
+          <button type="button" class="tv-btn" onclick="adjustTime('iftar','single',1)">+1</button>
+          <button type="button" class="tv-btn" onclick="adjustTime('iftar','single',5)">+5</button>
+        </div>
+        <div class="col-auto"><button type="button" class="tv-btn tv-btn-auto" onclick="resetPrayer('iftar')">Auto</button></div>
+      </div>
+
+      <div class="m-row" data-tab="ramadan" data-row="3">
+        <div class="col-name">&#1578;&#1585;&#1575;&#1608;&#1740;&#1581;</div>
+        <div class="col-time" style="width:55%;">
+          <button type="button" class="tv-btn" onclick="adjustTime('taraweeh','single',-15)">-15</button>
+          <button type="button" class="tv-btn" onclick="adjustTime('taraweeh','single',-5)">-5</button>
+          <span class="m-val" id="ed-taraweeh">--:--</span>
+          <button type="button" class="tv-btn" onclick="adjustTime('taraweeh','single',5)">+5</button>
+          <button type="button" class="tv-btn" onclick="adjustTime('taraweeh','single',15)">+15</button>
+        </div>
+        <div class="col-auto"><button type="button" class="tv-btn tv-btn-auto" onclick="resetPrayer('taraweeh')">Auto</button></div>
+      </div>
+
+      <div class="m-row" data-tab="ramadan" data-row="4">
+        <div class="col-name" style="width:24%;">Taraweeh Display</div>
+        <div class="col-time" style="width:55%;">
+          <button type="button" class="tv-btn tv-btn-accent" id="btn-taraweeh-mode" onclick="toggleTaraweehMode()">Auto (Ramadan Only)</button>
+        </div>
+        <div class="col-auto"></div>
+      </div>
+
+      <div class="m-row" data-tab="ramadan" data-row="5">
+        <div class="col-name">Hijri Date</div>
+        <div class="col-time" style="width:55%;">
           <button type="button" class="tv-btn" onclick="adjustHijri(-1)">-1 Day</button>
-          <span class="m-val" id="ed-hijri" style="min-width:14vw;">--</span>
+          <span class="m-val" id="ed-hijri" style="min-width:16vw;">--</span>
           <button type="button" class="tv-btn" onclick="adjustHijri(1)">+1 Day</button>
         </div>
-        <div class="col-time" style="color:#888888; font-size:1.2vw;">Moon Sighting Offset</div>
         <div class="col-auto"><button type="button" class="tv-btn tv-btn-auto" onclick="resetHijri()">Auto</button></div>
       </div>
     </div>
 
-    <div class="modal-foot" data-grid-row="7">
+    <!-- TAB 3: TV & SOUND -->
+    <div class="tab-panel" id="tab-system">
+      <div class="m-row" data-tab="system" data-row="1">
+        <div class="col-name" style="width:20%;">Masjid Name</div>
+        <div class="col-time" style="width:52%; justify-content:flex-start;">
+          <span class="m-val" id="ed-masjid-name" style="text-align:left; font-size:1.4vw;">--</span>
+        </div>
+        <div class="col-auto" style="width:26%;">
+          <button type="button" class="tv-btn tv-btn-accent" onclick="openRenameModal()">Rename Masjid</button>
+        </div>
+      </div>
+
+      <div class="m-row" data-tab="system" data-row="2">
+        <div class="col-name" style="width:20%;">Date &amp; Time</div>
+        <div class="col-time" style="width:52%; justify-content:flex-start;">
+          <span class="m-val" id="ed-datetime" style="text-align:left; font-size:1.4vw;">--</span>
+        </div>
+        <div class="col-auto" style="width:26%;">
+          <button type="button" class="tv-btn tv-btn-accent" onclick="openDateTimeModal()">Set Date &amp; Time</button>
+        </div>
+      </div>
+
+      <div class="m-row" data-tab="system" data-row="3">
+        <div class="col-name" style="width:20%;">Beep Sound</div>
+        <div class="col-time" style="width:78%; justify-content:flex-start;">
+          <button type="button" class="tv-btn tv-btn-accent" id="btn-sound-toggle" onclick="toggleSound()">Beep: ON</button>
+          <button type="button" class="tv-btn" onclick="playBeep('azan')">Test Azaan</button>
+          <button type="button" class="tv-btn" onclick="playBeep('jamaat')">Test Jamaat</button>
+          <button type="button" class="tv-btn" onclick="playBeep('sahar')">Test Sahar</button>
+          <button type="button" class="tv-btn" onclick="playBeep('iftar')">Test Iftar</button>
+        </div>
+      </div>
+
+      <div class="m-row" data-tab="system" data-row="4">
+        <div class="col-name" style="width:20%;">Preview Screens</div>
+        <div class="col-time" style="width:78%; justify-content:flex-start;">
+          <button type="button" class="tv-btn" onclick="startPreview('azan')">Azaan Blink</button>
+          <button type="button" class="tv-btn" onclick="startPreview('countdown')">Countdown</button>
+          <button type="button" class="tv-btn" onclick="startPreview('silent')">Phone Silent</button>
+          <button type="button" class="tv-btn" onclick="startPreview('sahar')">Sahar Dua</button>
+          <button type="button" class="tv-btn" onclick="startPreview('iftar')">Iftar Dua</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-foot" data-tab="all" data-row="99">
       <button type="button" class="tv-btn tv-btn-reset" onclick="resetAllManual()">Reset All to Auto</button>
       <div class="storage-note" id="storage-status">Checking TV storage...</div>
-      <button type="button" class="tv-btn tv-btn-save" id="close-edit-btn" onclick="closeModal()">Save &amp; Close</button>
+      <button type="button" class="tv-btn tv-btn-save" onclick="closeModal()">Save &amp; Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- SUB-MODAL: RENAME MASJID (D-PAD KEYBOARD + TEXT INPUT) -->
+<div class="modal-backdrop sub-layer" id="rename-modal">
+  <div class="modal-box" style="justify-content:space-between;">
+    <div class="modal-head">
+      <div class="modal-title">Rename Masjid</div>
+      <div style="font-size:1.2vw; color:#b5b5b5;">Use arrows + OK on keys below (or type directly)</div>
+    </div>
+    <div style="padding:8px 0;">
+      <input type="text" class="rename-input" id="rename-input" maxlength="48" />
+    </div>
+    <div id="kb-container"></div>
+    <div class="modal-foot" data-sub="rename" data-srow="5">
+      <button type="button" class="tv-btn tv-btn-reset" onclick="closeSubModal()">Cancel</button>
+      <button type="button" class="tv-btn tv-btn-auto" onclick="resetMasjidName()">Default Name</button>
+      <button type="button" class="tv-btn tv-btn-save" onclick="saveMasjidName()">Save Name</button>
+    </div>
+  </div>
+</div>
+
+<!-- SUB-MODAL: SET ENGLISH DATE & TIME -->
+<div class="modal-backdrop sub-layer" id="datetime-modal">
+  <div class="modal-box" style="justify-content:space-between;">
+    <div class="modal-head">
+      <div class="modal-title">Set English Date &amp; Time</div>
+      <div style="font-size:1.2vw; color:#b5b5b5;">Saved inside app (ticks accurately on inverter)</div>
+    </div>
+    <div class="dt-box">
+      <div class="dt-group" data-sub="datetime" data-srow="0">
+        <div class="dt-cell">
+          <div class="dt-lbl">Day</div>
+          <button type="button" class="tv-btn" onclick="adjDT('day',1)">+</button>
+          <div class="dt-num" id="dt-day">01</div>
+          <button type="button" class="tv-btn" onclick="adjDT('day',-1)">-</button>
+        </div>
+        <div class="dt-cell">
+          <div class="dt-lbl">Month</div>
+          <button type="button" class="tv-btn" onclick="adjDT('month',1)">+</button>
+          <div class="dt-num" id="dt-month">Jan</div>
+          <button type="button" class="tv-btn" onclick="adjDT('month',-1)">-</button>
+        </div>
+        <div class="dt-cell">
+          <div class="dt-lbl">Year</div>
+          <button type="button" class="tv-btn" onclick="adjDT('year',1)">+</button>
+          <div class="dt-num" id="dt-year">2027</div>
+          <button type="button" class="tv-btn" onclick="adjDT('year',-1)">-</button>
+        </div>
+        <div class="dt-cell">
+          <div class="dt-lbl">Hour</div>
+          <button type="button" class="tv-btn" onclick="adjDT('hour',1)">+</button>
+          <div class="dt-num" id="dt-hour">12</div>
+          <button type="button" class="tv-btn" onclick="adjDT('hour',-1)">-</button>
+        </div>
+        <div class="dt-cell">
+          <div class="dt-lbl">Minute</div>
+          <button type="button" class="tv-btn" onclick="adjDT('min',1)">+</button>
+          <div class="dt-num" id="dt-min">00</div>
+          <button type="button" class="tv-btn" onclick="adjDT('min',-1)">-</button>
+        </div>
+        <div class="dt-cell">
+          <div class="dt-lbl">AM / PM</div>
+          <button type="button" class="tv-btn tv-btn-accent" id="dt-ampm-btn" onclick="adjDT('ampm',0)" style="margin-top:20px; padding:10px 16px; font-size:1.8vw;">AM</button>
+        </div>
+      </div>
+      <div class="dt-preview" id="dt-preview">--</div>
+    </div>
+    <div class="modal-foot" data-sub="datetime" data-srow="1">
+      <button type="button" class="tv-btn tv-btn-reset" onclick="closeSubModal()">Cancel</button>
+      <button type="button" class="tv-btn tv-btn-auto" onclick="resetClockToTV()">Use TV Clock</button>
+      <button type="button" class="tv-btn tv-btn-save" onclick="saveDateTime()">Save Date &amp; Time</button>
     </div>
   </div>
 </div>
 
 <script>
 /* =====================================================================
-   SETTINGS — EDIT ONLY THIS BLOCK IF YOU WANT TO ADJUST AUTO RULES
+   SETTINGS — DEFAULT MASJID RULES
    ===================================================================== */
 var CONFIG = {
+  masjidName: "Masjid-e-Baba Aadam - NANDED",
   lat: 19.14622,
   lng: 77.32559,
   tzOffset: 5.5,
   fajrAngle: 18,
   ishaAngle: 18,
-  asrFactor: 2,
+  asrFactor: 2, // 2 = Sunni Hanafi
 
   // Madrasa Arabia Tajweedul Quran poster offsets
   fajrStartOffsetMin: 12,
-  sunriseOffsetMin: 0, // 0 = true sunrise (6:51 AM on Dec 24); -6 = poster Tulu (6:45 AM)
+  sunriseOffsetMin: 0, // 0 = true sunrise (6:52 AM on Dec 27); -6 = poster Tulu
 
   // Fajr: Jamaat at least 30 min before sunrise, rounded down to 5 min
   fajrBeforeSunriseMin: 30,
@@ -540,7 +1189,7 @@ var CONFIG = {
   asrRoundStepMin: 15,
   asrJamatGap: 15,
 
-  // Maghrib: Sunset + 1 min baseline + 6 min extra, Jamaat +1 min
+  // Maghrib: Sunset + 1 min baseline + 6 min extra = poster Maghrib / Iftar Start
   maghribBaseOffset: 1,
   maghribExtraOffset: 6,
   maghribJamatGap: 1,
@@ -550,15 +1199,23 @@ var CONFIG = {
   ishaRoundStepMin: 15,
   ishaJamatGap: 15,
 
-  // Hijri calendar settings: advances automatically after Maghrib (matches 15 Rajab 1448 on Dec 24 evening)
+  // Ramadan / Sahar / Iftar / Taraweeh
+  // 10 min before raw Karachi 18 deg Fajr aligns closely with Nanded 2022/2023 Ramadan posters
+  saharBeforeRawFajrMin: 10,
+  taraweehTime: "20:00", // 8:00 PM default (editable from remote)
+
+  // Hijri calendar: 1 Ramadan 1448 falls on Mon Feb 8, 2027 (use -1 Day on remote if sighted Feb 9)
   hijriDefaultOffset: 0,
-  hijriChangeAtMaghrib: true
+  hijriChangeAtMaghrib: true,
+
+  // Alert durations (seconds)
+  azanBlinkSec: 60,
+  jamaatMsgSec: 120,
+  saharDuaSec: 90,
+  iftarDuaSec: 120
 };
 
-var MONTHLY_OVERRIDES = {};
-var DAILY_OVERRIDES = {};
-
-/* ---------- OFFLINE SOLAR & HIJRI ENGINE (ES5 — NO INTERNET NEEDED) ---------- */
+/* ---------- OFFLINE SOLAR & HIJRI ENGINE (ES5) ---------- */
 var D2R = Math.PI / 180;
 var R2D = 180 / Math.PI;
 function dsin(d) { return Math.sin(d * D2R); }
@@ -571,16 +1228,8 @@ function darctan2(y, x) { return Math.atan2(y, x) * R2D; }
 function fix(a, b) { a = a - b * Math.floor(a / b); return a < 0 ? a + b : a; }
 function fixAngle(a) { return fix(a, 360); }
 function fixHour(a) { return fix(a, 24); }
-
-function roundUpToStep(mins, step) {
-  if (!step || step <= 1) return mins;
-  return Math.ceil(mins / step) * step;
-}
-
-function roundDownToStep(mins, step) {
-  if (!step || step <= 1) return mins;
-  return Math.floor(mins / step) * step;
-}
+function roundUpToStep(mins, step) { return (!step || step <= 1) ? mins : Math.ceil(mins / step) * step; }
+function roundDownToStep(mins, step) { return (!step || step <= 1) ? mins : Math.floor(mins / step) * step; }
 
 function julianDate(year, month, day) {
   if (month <= 2) { year -= 1; month += 12; }
@@ -603,7 +1252,7 @@ var HIJRI_MONTHS = [
   "Ramadan", "Shawwal", "Dhul Qadah", "Dhul Hijjah"
 ];
 
-function getHijriString(now, afterMaghrib) {
+function getHijriParts(now, afterMaghrib) {
   var offset = (typeof manualOverrides.hijriOffset === "number")
     ? manualOverrides.hijriOffset
     : CONFIG.hijriDefaultOffset;
@@ -620,7 +1269,7 @@ function getHijriString(now, afterMaghrib) {
   var m = Math.floor((24 * l) / 709);
   var d = l - Math.floor((709 * m) / 24);
   var y = 30 * n + j - 30;
-  return d + " " + HIJRI_MONTHS[m - 1] + " " + y;
+  return { day: d, month: m, year: y, text: d + " " + HIJRI_MONTHS[m - 1] + " " + y };
 }
 
 function sunPosition(jd) {
@@ -655,16 +1304,9 @@ function asrTime(jd, lat, factor) {
   return sunAngleTime(jd, lat, angle, false);
 }
 
-function toMinutesOfDay(hours) {
-  return ((Math.floor(hours * 60 + 0.5) % 1440) + 1440) % 1440;
-}
-
+function toMinutesOfDay(hours) { return ((Math.floor(hours * 60 + 0.5) % 1440) + 1440) % 1440; }
 function pad2(n) { return n < 10 ? "0" + n : "" + n; }
-
-function parseHHMM(s) {
-  var p = s.split(":");
-  return parseInt(p[0], 10) * 60 + parseInt(p[1], 10);
-}
+function parseHHMM(s) { var p = s.split(":"); return parseInt(p[0], 10) * 60 + parseInt(p[1], 10); }
 
 function format12HTML(totalMin) {
   totalMin = ((totalMin % 1440) + 1440) % 1440;
@@ -686,7 +1328,7 @@ function format12Plain(totalMin) {
   return h + ":" + pad2(m) + " " + ap;
 }
 
-/* ---------- MANUAL REMOTE OVERRIDES & STORAGE ---------- */
+/* ---------- STORAGE & PERSISTENCE ---------- */
 var STORAGE_KEY = "masjid_baba_aadam_overrides_v2";
 var storageWorks = false;
 var manualOverrides = {};
@@ -716,7 +1358,7 @@ function initStorage() {
   var el = document.getElementById("storage-status");
   if (el) {
     el.innerHTML = storageWorks
-      ? "Saved on TV (stays saved after reload)"
+      ? "Saved on TV (survives restarts)"
       : "Active in memory only (keep TV on inverter)";
   }
 }
@@ -728,6 +1370,58 @@ function saveManualOverrides() {
   } catch (e) {}
 }
 
+function getNow() {
+  var off = (typeof manualOverrides.clockOffsetMs === "number") ? manualOverrides.clockOffsetMs : 0;
+  return new Date(new Date().getTime() + off);
+}
+
+function getMasjidName() {
+  return (typeof manualOverrides.masjidName === "string" && manualOverrides.masjidName.length > 0)
+    ? manualOverrides.masjidName
+    : CONFIG.masjidName;
+}
+
+/* ---------- BEEP ENGINE (NATIVE ANDROID + WEB AUDIO FALLBACK) ---------- */
+function isSoundEnabled() {
+  return manualOverrides.soundEnabled !== false;
+}
+
+function playBeep(kind) {
+  if (!isSoundEnabled()) return;
+  try {
+    if (window.AndroidBeep && typeof window.AndroidBeep.play === "function") {
+      window.AndroidBeep.play(kind);
+      return;
+    }
+  } catch (e) {}
+  try {
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    var ctx = new AC();
+    var freqs = [880, 660, 880];
+    if (kind === "jamaat") freqs = [988, 988];
+    else if (kind === "sahar") freqs = [784, 659, 523];
+    else if (kind === "iftar") freqs = [523, 659, 784, 1046];
+    var t = ctx.currentTime;
+    for (var i = 0; i < freqs.length; i++) {
+      var osc = ctx.createOscillator();
+      var gain = ctx.createGain();
+      osc.type = "sine";
+      osc.frequency.value = freqs[i];
+      gain.gain.setValueAtTime(0.001, t);
+      gain.gain.exponentialRampToValueAtTime(0.28, t + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, t + 0.25);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(t);
+      osc.stop(t + 0.27);
+      t += 0.36;
+    }
+    setTimeout(function () { if (ctx.close) ctx.close(); }, (freqs.length * 420) + 200);
+  } catch (e2) {}
+}
+
+/* ---------- SCHEDULE CALCULATION ---------- */
 var KEYS = ["fajr", "dhuhr", "asr", "maghrib", "isha"];
 var URDU_LABELS = {
   fajr: "\u0641\u062c\u0631",
@@ -737,8 +1431,11 @@ var URDU_LABELS = {
   maghrib: "\u0645\u063a\u0631\u0628",
   isha: "\u0639\u0634\u0627\u0621"
 };
+var URDU_AZAN_SUFFIX = "\u06a9\u06cc \u0627\u0630\u0627\u0646";
 var URDU_MEIN = "\u0645\u06cc\u06ba";
 var URDU_IQAMAT = "\u0627\u0642\u0627\u0645\u062a";
+var URDU_SAHAR_END = "\u0633\u062d\u0631 \u062e\u062a\u0645";
+var URDU_IFTAR = "\u0627\u0641\u0637\u0627\u0631";
 var DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
@@ -746,11 +1443,9 @@ var scheduleCache = {};
 var cacheKeys = [];
 var lastHTML = {};
 var lastClass = {};
+var lastStyle = {};
 
-function clearScheduleCache() {
-  scheduleCache = {};
-  cacheKeys = [];
-}
+function clearScheduleCache() { scheduleCache = {}; cacheKeys = []; }
 
 function setHTML(id, val) {
   if (lastHTML[id] !== val) {
@@ -758,11 +1453,16 @@ function setHTML(id, val) {
     lastHTML[id] = val;
   }
 }
-
 function setClass(id, val) {
   if (lastClass[id] !== val) {
     document.getElementById(id).className = val;
     lastClass[id] = val;
+  }
+}
+function setDisp(id, val) {
+  if (lastStyle[id] !== val) {
+    document.getElementById(id).style.display = val;
+    lastStyle[id] = val;
   }
 }
 
@@ -782,7 +1482,8 @@ function getScheduleForDate(d) {
   var tzShift = CONFIG.tzOffset - CONFIG.lng / 15;
   var lat = CONFIG.lat;
 
-  var fajrStartMin = toMinutesOfDay(sunAngleTime(jDate + 5 / 24, lat, CONFIG.fajrAngle, true) + tzShift) + CONFIG.fajrStartOffsetMin;
+  var rawFajrMin = toMinutesOfDay(sunAngleTime(jDate + 5 / 24, lat, CONFIG.fajrAngle, true) + tzShift);
+  var fajrStartMin = rawFajrMin + CONFIG.fajrStartOffsetMin;
   var sunriseMin = toMinutesOfDay(sunAngleTime(jDate + 6 / 24, lat, 0.833, true) + tzShift) + CONFIG.sunriseOffsetMin;
   var asrRawMin = toMinutesOfDay(asrTime(jDate + 16 / 24, lat, CONFIG.asrFactor) + tzShift);
   var sunsetMin = toMinutesOfDay(sunAngleTime(jDate + 18 / 24, lat, 0.833, false) + tzShift);
@@ -806,9 +1507,16 @@ function getScheduleForDate(d) {
   var ishaAzanMin = roundUpToStep(ishaRawMin + CONFIG.ishaOffsetMin, CONFIG.ishaRoundStepMin);
   var ishaIqMin = ishaAzanMin + CONFIG.ishaJamatGap;
 
+  var saharEndMin = rawFajrMin - CONFIG.saharBeforeRawFajrMin;
+  var iftarStartMin = maghribAzanMin;
+  var taraweehMin = parseHHMM(CONFIG.taraweehTime);
+
   var out = {
     shuruq: sunriseMin,
     jumua: jumuaMin,
+    sahar: saharEndMin,
+    iftar: iftarStartMin,
+    taraweeh: taraweehMin,
     fajr: { azan: fajrAzanMin, iq: fajrIqMin },
     dhuhr: { azan: dhuhrAzanMin, iq: dhuhrIqMin },
     asr: { azan: asrAzanMin, iq: asrIqMin },
@@ -816,26 +1524,10 @@ function getScheduleForDate(d) {
     isha: { azan: ishaAzanMin, iq: ishaIqMin }
   };
 
-  var mm = pad2(m);
-  var mmdd = mm + "-" + pad2(day);
-  var ovList = [MONTHLY_OVERRIDES[mm], DAILY_OVERRIDES[mmdd]];
-  for (var i = 0; i < ovList.length; i++) {
-    var ov = ovList[i];
-    if (!ov) continue;
-    if (ov.shuruq) out.shuruq = parseHHMM(ov.shuruq);
-    if (ov.jumua) out.jumua = parseHHMM(ov.jumua);
-    for (var j = 0; j < KEYS.length; j++) {
-      var k = KEYS[j];
-      if (ov[k]) {
-        if (ov[k].azan) out[k].azan = parseHHMM(ov[k].azan);
-        if (ov[k].iq) out[k].iq = parseHHMM(ov[k].iq);
-      }
-    }
-  }
+  if (typeof manualOverrides.jumua === "number") out.jumua = manualOverrides.jumua;
+  if (typeof manualOverrides.sahar === "number") out.sahar = manualOverrides.sahar;
+  if (typeof manualOverrides.taraweeh === "number") out.taraweeh = manualOverrides.taraweeh;
 
-  if (typeof manualOverrides.jumua === "number") {
-    out.jumua = manualOverrides.jumua;
-  }
   for (var r = 0; r < KEYS.length; r++) {
     var rk = KEYS[r];
     if (manualOverrides[rk]) {
@@ -844,13 +1536,84 @@ function getScheduleForDate(d) {
     }
   }
 
+  // Iftar syncs to Maghrib Azaan unless explicitly overridden
+  if (typeof manualOverrides.iftar === "number") {
+    out.iftar = manualOverrides.iftar;
+  } else {
+    out.iftar = out.maghrib.azan;
+  }
+
   scheduleCache[cacheKey] = out;
   cacheKeys.push(cacheKey);
   return out;
 }
 
+/* ---------- ALERT & BEEP TRACKING ---------- */
+var isInitialLoad = true;
+var firedEvents = {};
+var firedDateKey = "";
+var previewMode = null;
+var previewTimer = null;
+
+function checkAndFireBeep(key, kind, nowSec, targetSec) {
+  if (nowSec >= targetSec && nowSec <= targetSec + 4) {
+    if (!firedEvents[key]) {
+      firedEvents[key] = true;
+      if (!isInitialLoad) playBeep(kind);
+    }
+  }
+}
+
+function showAlertOverlay(mode, activeKey, data, isPreview, isRamadanNow) {
+  var overlay = document.getElementById("alert-overlay");
+  if (!mode) {
+    setClass("alert-overlay", "alert-overlay");
+    return;
+  }
+
+  var cls = "alert-overlay open";
+  if (mode === "sahar" || mode === "iftar") cls += " dua-theme";
+  if (mode === "silent") cls += " silent-theme";
+  if (isPreview) cls += " preview-top";
+  setClass("alert-overlay", cls);
+  setDisp("preview-hint", isPreview ? "block" : "none");
+
+  setDisp("pane-azan", mode === "azan" ? "flex" : "none");
+  setDisp("pane-countdown", mode === "countdown" ? "flex" : "none");
+  setDisp("pane-silent", mode === "silent" ? "flex" : "none");
+  setDisp("pane-sahar", mode === "sahar" ? "flex" : "none");
+  setDisp("pane-iftar", mode === "iftar" ? "flex" : "none");
+
+  if (mode === "azan") {
+    setHTML("alert-azan-text", data.azanUr);
+    setHTML("alert-azan-sub", data.azanEn);
+  } else if (mode === "countdown") {
+    setHTML("alert-cd-label", data.cdLabel);
+    setHTML("alert-cd-timer", data.cdTime);
+  } else if (mode === "sahar") {
+    if (isRamadanNow || isPreview) {
+      setHTML("sahar-dua-ar", "\u0646\u064e\u0648\u064e\u064a\u0652\u062a\u064f \u0623\u064e\u0646\u0652 \u0623\u064e\u0635\u064f\u0648\u0645\u064e \u063a\u064e\u062f\u064b\u0627 \u0644\u0650\u0644\u0651\u0670\u0647\u0650 \u062a\u064e\u0639\u064e\u0627\u0644\u0670\u0649 \u0645\u0650\u0646\u0652 \u0635\u064e\u0648\u0652\u0645\u0650 \u0631\u064e\u0645\u064e\u0636\u064e\u0627\u0646\u064e");
+      setHTML("sahar-dua-ur", "\u0645\u06cc\u06ba \u0646\u06d2 \u06a9\u0644 \u0627\u0644\u0644\u06c1 \u062a\u0639\u0627\u0644\u06cc\u0670 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0631\u0645\u0636\u0627\u0646 \u06a9\u06d2 \u0631\u0648\u0632\u06d2 \u06a9\u06cc \u0646\u06cc\u062a \u06a9\u06cc");
+    } else {
+      setHTML("sahar-dua-ar", "\u0646\u064e\u0648\u064e\u064a\u0652\u062a\u064f \u0623\u064e\u0646\u0652 \u0623\u064e\u0635\u064f\u0648\u0645\u064e \u063a\u064e\u062f\u064b\u0627 \u0644\u0650\u0644\u0651\u0670\u0647\u0650 \u062a\u064e\u0639\u064e\u0627\u0644\u0670\u0649");
+      setHTML("sahar-dua-ur", "\u0645\u06cc\u06ba \u0646\u06d2 \u06a9\u0644 \u0627\u0644\u0644\u06c1 \u062a\u0639\u0627\u0644\u06cc\u0670 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0631\u0648\u0632\u06d2 \u06a9\u06cc \u0646\u06cc\u062a \u06a9\u06cc");
+    }
+  }
+}
+
+/* ---------- MAIN RENDER LOOP (1s TICK) ---------- */
 function render() {
-  var now = new Date();
+  var now = getNow();
+  var dayKey = now.getFullYear() + "-" + pad2(now.getMonth() + 1) + "-" + pad2(now.getDate());
+  if (firedDateKey !== dayKey) {
+    firedEvents = {};
+    firedDateKey = dayKey;
+  }
+
+  var mName = getMasjidName();
+  setHTML("masjid-title", mName);
+  setHTML("alert-masjid-title", mName);
+
   var h24 = now.getHours();
   var ap = h24 >= 12 ? "PM" : "AM";
   var h12 = h24 % 12;
@@ -859,15 +1622,40 @@ function render() {
   var today = getScheduleForDate(now);
   var nowSec = now.getHours() * 3600 + now.getMinutes() * 60 + now.getSeconds();
   var afterMaghrib = nowSec >= (today.maghrib.azan * 60);
+  var hijri = getHijriParts(now, afterMaghrib);
+  var isRamadan = (hijri.month === 9);
+  var showTaraweeh = isRamadan || (manualOverrides.taraweehAlways === true);
 
   setHTML("clock-hm", h12 + ":" + pad2(now.getMinutes()));
   setHTML("clock-sec", ":" + pad2(now.getSeconds()));
   setHTML("clock-ampm", ap);
-  setHTML("clock-hijri", getHijriString(now, afterMaghrib));
+  setHTML("clock-hijri", hijri.text);
   setHTML("clock-date", DAYS[now.getDay()] + ", " + now.getDate() + " " + MONTHS[now.getMonth()] + " " + now.getFullYear());
 
   setHTML("shuruq-time", format12HTML(today.shuruq));
   setHTML("jumua-time", format12HTML(today.jumua));
+  setHTML("sahar-time", format12Plain(today.sahar));
+  setHTML("iftar-time", format12Plain(today.iftar));
+  setHTML("taraweeh-time", format12Plain(today.taraweeh));
+  setClass("taraweeh-pill", showTaraweeh ? "taraweeh-pill show" : "taraweeh-pill");
+
+  // Sahar / Iftar countdown
+  var saharSec = today.sahar * 60;
+  var iftarSec = today.iftar * 60;
+  var rozaCD = "";
+  if (nowSec < saharSec) {
+    var sDiff = Math.floor((saharSec - nowSec) / 60);
+    rozaCD = URDU_SAHAR_END + " " + URDU_MEIN + " <span dir=\"ltr\">" + pad2(Math.floor(sDiff / 60)) + ":" + pad2(sDiff % 60) + "</span>";
+  } else if (nowSec < iftarSec) {
+    var iDiff = Math.floor((iftarSec - nowSec) / 60);
+    rozaCD = URDU_IFTAR + " " + URDU_MEIN + " <span dir=\"ltr\">" + pad2(Math.floor(iDiff / 60)) + ":" + pad2(iDiff % 60) + "</span>";
+  } else {
+    var tom = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+    var tomS = getScheduleForDate(tom);
+    var nsDiff = Math.floor(((86400 - nowSec) + tomS.sahar * 60) / 60);
+    rozaCD = URDU_SAHAR_END + " " + URDU_MEIN + " <span dir=\"ltr\">" + pad2(Math.floor(nsDiff / 60)) + ":" + pad2(nsDiff % 60) + "</span>";
+  }
+  setHTML("roza-countdown", rozaCD);
 
   var isFriday = now.getDay() === 5;
   var activeKey = "fajr";
@@ -877,6 +1665,8 @@ function render() {
     var k = KEYS[i];
     setHTML("azan-" + k, format12HTML(today[k].azan));
     setHTML("iq-" + k, format12HTML(today[k].iq));
+    setHTML("ab-az-" + k, format12HTML(today[k].azan));
+    setHTML("ab-iq-" + k, format12HTML(today[k].iq));
   }
 
   for (var j = 0; j < KEYS.length; j++) {
@@ -910,48 +1700,156 @@ function render() {
   for (var c = 0; c < KEYS.length; c++) {
     var ck = KEYS[c];
     setClass("card-" + ck, ck === activeKey ? "prayer-card active" : "prayer-card");
+    setClass("ab-" + ck, ck === activeKey ? "ab-card active" : "ab-card");
   }
   setHTML("countdown-text", countdownHTML);
+
+  // Trigger beeps & pick auto full-screen alert (priority check)
+  checkAndFireBeep("sahar", "sahar", nowSec, saharSec);
+  checkAndFireBeep("iftar", "iftar", nowSec, iftarSec);
+
+  var alertMode = null;
+  var alertData = {};
+
+  // Non-Maghrib prayers: Azaan blink (60s) -> Big MM:SS Iqamah countdown -> Jamaat phone-silent (120s)
+  for (var a = 0; a < KEYS.length; a++) {
+    var ak = KEYS[a];
+    if (ak === "maghrib") continue;
+    var aSec = today[ak].azan * 60;
+    var qSec = today[ak].iq * 60;
+    var aUr = (ak === "dhuhr" && isFriday) ? URDU_LABELS.jumua : URDU_LABELS[ak];
+    var aEn = (ak === "dhuhr" && isFriday) ? "Jumua Athan" : (ak.charAt(0).toUpperCase() + ak.slice(1) + " Athan");
+
+    checkAndFireBeep("azan_" + ak, "azan", nowSec, aSec);
+    checkAndFireBeep("iq_" + ak, "jamaat", nowSec, qSec);
+
+    if (nowSec >= aSec && nowSec < aSec + CONFIG.azanBlinkSec && nowSec < qSec) {
+      alertMode = "azan";
+      alertData = { azanUr: aUr + " " + URDU_AZAN_SUFFIX, azanEn: aEn };
+      activeKey = ak;
+    } else if (nowSec >= aSec + CONFIG.azanBlinkSec && nowSec < qSec) {
+      var rem = qSec - nowSec;
+      alertMode = "countdown";
+      alertData = {
+        cdLabel: aUr + " " + URDU_IQAMAT + " " + URDU_MEIN,
+        cdTime: pad2(Math.floor(rem / 60)) + ":" + pad2(rem % 60)
+      };
+      activeKey = ak;
+    } else if (nowSec >= qSec && nowSec < qSec + CONFIG.jamaatMsgSec) {
+      alertMode = "silent";
+      activeKey = ak;
+    }
+  }
+
+  // Sahar End Dua & Iftar Start Dua (if not overridden by an active prayer alert)
+  if (!alertMode) {
+    if (nowSec >= iftarSec && nowSec < iftarSec + CONFIG.iftarDuaSec) {
+      alertMode = "iftar";
+      activeKey = "maghrib";
+    } else if (nowSec >= saharSec && nowSec < saharSec + CONFIG.saharDuaSec) {
+      alertMode = "sahar";
+      activeKey = "fajr";
+    }
+  }
+
+  for (var c2 = 0; c2 < KEYS.length; c2++) {
+    setClass("ab-" + KEYS[c2], KEYS[c2] === activeKey ? "ab-card active" : "ab-card");
+  }
+
+  if (previewMode) {
+    var pData = {};
+    if (previewMode === "azan") pData = { azanUr: "\u0639\u0634\u0627\u0621 " + URDU_AZAN_SUFFIX, azanEn: "Isha Athan (Preview)" };
+    if (previewMode === "countdown") pData = { cdLabel: URDU_IQAMAT + " " + URDU_MEIN, cdTime: "09:45" };
+    showAlertOverlay(previewMode, activeKey, pData, true, isRamadan);
+  } else if (!modalOpen && !subModalOpen) {
+    showAlertOverlay(alertMode, activeKey, alertData, false, isRamadan);
+  } else {
+    showAlertOverlay(null, activeKey, {}, false, isRamadan);
+  }
+
+  isInitialLoad = false;
 }
 
-/* ---------- TV REMOTE EDITOR LOGIC & D-PAD NAVIGATION ---------- */
+/* ---------- PREVIEW CONTROLS ---------- */
+function startPreview(mode) {
+  previewMode = mode;
+  if (mode === "azan") playBeep("azan");
+  else if (mode === "silent") playBeep("jamaat");
+  else if (mode === "sahar") playBeep("sahar");
+  else if (mode === "iftar") playBeep("iftar");
+  if (previewTimer) clearTimeout(previewTimer);
+  previewTimer = setTimeout(closePreviewIfActive, 8000);
+  render();
+}
+
+function closePreviewIfActive() {
+  if (!previewMode) return;
+  previewMode = null;
+  if (previewTimer) { clearTimeout(previewTimer); previewTimer = null; }
+  render();
+}
+
+/* ---------- TV REMOTE EDITOR TABS & NAVIGATION ---------- */
 var modalOpen = false;
+var subModalOpen = null; // null | "rename" | "datetime"
+var activeTab = "prayers";
 var idleTimer = null;
 var btnGrid = [];
 var focusR = 0;
 var focusC = 0;
 
-function buildButtonGrid() {
+function resetIdleTimer() {
+  if (idleTimer) clearTimeout(idleTimer);
+  if (modalOpen && !subModalOpen && !previewMode) {
+    idleTimer = setTimeout(closeModal, 90000);
+  }
+}
+
+function buildGridForContainer(containerSelector, rowAttr, filterFn) {
   btnGrid = [];
-  var rows = document.querySelectorAll("[data-grid-row]");
-  for (var r = 0; r < rows.length; r++) {
-    var btns = rows[r].getElementsByTagName("button");
+  var nodes = document.querySelectorAll(containerSelector);
+  for (var i = 0; i < nodes.length; i++) {
+    if (filterFn && !filterFn(nodes[i])) continue;
+    var els = nodes[i].querySelectorAll("button, input");
+    if (els.length === 0) continue;
     var rowArr = [];
-    for (var c = 0; c < btns.length; c++) {
-      rowArr.push(btns[c]);
+    for (var j = 0; j < els.length; j++) {
+      rowArr.push(els[j]);
       (function (rr, cc, el) {
-        el.onfocus = function () {
-          focusR = rr;
-          focusC = cc;
-        };
-      })(r, c, btns[c]);
+        el.onfocus = function () { focusR = rr; focusC = cc; };
+      })(btnGrid.length, j, els[j]);
     }
     btnGrid.push(rowArr);
   }
 }
 
-function resetIdleTimer() {
-  if (idleTimer) clearTimeout(idleTimer);
-  if (modalOpen) {
-    idleTimer = setTimeout(closeModal, 90000);
+function rebuildMainGrid() {
+  buildGridForContainer("#edit-modal [data-tab]", "data-tab", function (el) {
+    var t = el.getAttribute("data-tab");
+    return t === "all" || t === activeTab;
+  });
+}
+
+function switchTab(tabName) {
+  activeTab = tabName;
+  var tabs = ["prayers", "ramadan", "system"];
+  for (var i = 0; i < tabs.length; i++) {
+    var t = tabs[i];
+    document.getElementById("tab-" + t).className = (t === tabName) ? "tab-panel active" : "tab-panel";
+    document.getElementById("tab-btn-" + t).className = (t === tabName) ? "tab-btn active" : "tab-btn";
   }
+  refreshModalValues();
+  rebuildMainGrid();
+  var focusBtn = document.getElementById("tab-btn-" + tabName);
+  if (focusBtn) focusBtn.focus();
+  resetIdleTimer();
 }
 
 function refreshModalValues() {
-  var now = new Date();
+  var now = getNow();
   var today = getScheduleForDate(now);
   var nowSec = now.getHours() * 3600 + now.getMinutes() * 60 + now.getSeconds();
-  var afterMaghrib = nowSec >= (today.maghrib.azan * 60);
+  var hijri = getHijriParts(now, nowSec >= today.maghrib.azan * 60);
 
   for (var i = 0; i < KEYS.length; i++) {
     var k = KEYS[i];
@@ -959,20 +1857,33 @@ function refreshModalValues() {
     var iqEl = document.getElementById("ed-" + k + "-iq");
     azEl.innerHTML = format12Plain(today[k].azan);
     iqEl.innerHTML = format12Plain(today[k].iq);
-    var isAzManual = manualOverrides[k] && typeof manualOverrides[k].azan === "number";
-    var isIqManual = manualOverrides[k] && typeof manualOverrides[k].iq === "number";
-    azEl.className = isAzManual ? "m-val manual" : "m-val";
-    iqEl.className = isIqManual ? "m-val manual" : "m-val";
+    azEl.className = (manualOverrides[k] && typeof manualOverrides[k].azan === "number") ? "m-val manual" : "m-val";
+    iqEl.className = (manualOverrides[k] && typeof manualOverrides[k].iq === "number") ? "m-val manual" : "m-val";
   }
-  var jEl = document.getElementById("ed-jumua");
-  jEl.innerHTML = format12Plain(today.jumua);
-  jEl.className = (typeof manualOverrides.jumua === "number") ? "m-val manual" : "m-val";
+
+  var mapSingle = [
+    ["ed-jumua", today.jumua, typeof manualOverrides.jumua === "number"],
+    ["ed-sahar", today.sahar, typeof manualOverrides.sahar === "number"],
+    ["ed-iftar", today.iftar, typeof manualOverrides.iftar === "number"],
+    ["ed-taraweeh", today.taraweeh, typeof manualOverrides.taraweeh === "number"]
+  ];
+  for (var s = 0; s < mapSingle.length; s++) {
+    var el = document.getElementById(mapSingle[s][0]);
+    el.innerHTML = format12Plain(mapSingle[s][1]);
+    el.className = mapSingle[s][2] ? "m-val manual" : "m-val";
+  }
 
   var hEl = document.getElementById("ed-hijri");
-  hEl.innerHTML = getHijriString(now, afterMaghrib);
-  hEl.className = (typeof manualOverrides.hijriOffset === "number" && manualOverrides.hijriOffset !== 0)
-    ? "m-val manual"
-    : "m-val";
+  hEl.innerHTML = hijri.text;
+  hEl.className = (typeof manualOverrides.hijriOffset === "number" && manualOverrides.hijriOffset !== 0) ? "m-val manual" : "m-val";
+
+  document.getElementById("btn-taraweeh-mode").innerHTML = (manualOverrides.taraweehAlways === true)
+    ? "Always On (Testing)"
+    : "Auto (Ramadan Only)";
+  document.getElementById("ed-masjid-name").innerHTML = getMasjidName();
+  document.getElementById("ed-datetime").innerHTML =
+    now.getDate() + " " + MONTHS[now.getMonth()] + " " + now.getFullYear() + "  " + format12Plain(now.getHours() * 60 + now.getMinutes());
+  document.getElementById("btn-sound-toggle").innerHTML = isSoundEnabled() ? "Beep: ON" : "Beep: OFF";
 }
 
 function openModal() {
@@ -980,37 +1891,38 @@ function openModal() {
   modalOpen = true;
   refreshModalValues();
   document.getElementById("edit-modal").className = "modal-backdrop open";
-  focusR = 0;
-  focusC = 0;
-  if (btnGrid.length > 0 && btnGrid[0].length > 0) {
-    btnGrid[0][0].focus();
-  }
+  switchTab(activeTab);
   resetIdleTimer();
 }
 
 function closeModal() {
   modalOpen = false;
-  if (idleTimer) {
-    clearTimeout(idleTimer);
-    idleTimer = null;
-  }
+  subModalOpen = null;
+  if (idleTimer) { clearTimeout(idleTimer); idleTimer = null; }
   document.getElementById("edit-modal").className = "modal-backdrop";
-  if (document.activeElement && document.activeElement.blur) {
-    document.activeElement.blur();
-  }
+  document.getElementById("rename-modal").className = "modal-backdrop sub-layer";
+  document.getElementById("datetime-modal").className = "modal-backdrop sub-layer";
+  if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+  render();
 }
 
 function adjustTime(prayerKey, field, delta) {
-  var today = getScheduleForDate(new Date());
-  if (prayerKey === "jumua") {
-    var nextJ = ((today.jumua + delta) % 1440 + 1440) % 1440;
-    manualOverrides.jumua = nextJ;
+  var today = getScheduleForDate(getNow());
+  if (field === "single") {
+    manualOverrides[prayerKey] = ((today[prayerKey] + delta) % 1440 + 1440) % 1440;
   } else {
-    var cur = today[prayerKey][field];
-    var nextVal = ((cur + delta) % 1440 + 1440) % 1440;
     if (!manualOverrides[prayerKey]) manualOverrides[prayerKey] = {};
-    manualOverrides[prayerKey][field] = nextVal;
+    manualOverrides[prayerKey][field] = ((today[prayerKey][field] + delta) % 1440 + 1440) % 1440;
   }
+  saveManualOverrides();
+  clearScheduleCache();
+  render();
+  refreshModalValues();
+  resetIdleTimer();
+}
+
+function resetPrayer(prayerKey) {
+  if (manualOverrides[prayerKey] !== undefined) delete manualOverrides[prayerKey];
   saveManualOverrides();
   clearScheduleCache();
   render();
@@ -1019,9 +1931,7 @@ function adjustTime(prayerKey, field, delta) {
 }
 
 function adjustHijri(delta) {
-  var cur = (typeof manualOverrides.hijriOffset === "number")
-    ? manualOverrides.hijriOffset
-    : CONFIG.hijriDefaultOffset;
+  var cur = (typeof manualOverrides.hijriOffset === "number") ? manualOverrides.hijriOffset : CONFIG.hijriDefaultOffset;
   manualOverrides.hijriOffset = cur + delta;
   saveManualOverrides();
   render();
@@ -1030,23 +1940,26 @@ function adjustHijri(delta) {
 }
 
 function resetHijri() {
-  if (manualOverrides.hijriOffset !== undefined) {
-    delete manualOverrides.hijriOffset;
-  }
+  delete manualOverrides.hijriOffset;
   saveManualOverrides();
   render();
   refreshModalValues();
   resetIdleTimer();
 }
 
-function resetPrayer(prayerKey) {
-  if (manualOverrides[prayerKey] !== undefined) {
-    delete manualOverrides[prayerKey];
-  }
+function toggleTaraweehMode() {
+  manualOverrides.taraweehAlways = !(manualOverrides.taraweehAlways === true);
   saveManualOverrides();
-  clearScheduleCache();
   render();
   refreshModalValues();
+  resetIdleTimer();
+}
+
+function toggleSound() {
+  manualOverrides.soundEnabled = !isSoundEnabled();
+  saveManualOverrides();
+  refreshModalValues();
+  if (isSoundEnabled()) playBeep("test");
   resetIdleTimer();
 }
 
@@ -1059,9 +1972,197 @@ function resetAllManual() {
   resetIdleTimer();
 }
 
+/* ---------- SUB-MODAL: RENAME MASJID ---------- */
+var kbUpper = true;
+
+function buildKeyboard() {
+  var rows = [
+    ["Q","W","E","R","T","Y","U","I","O","P"],
+    ["A","S","D","F","G","H","J","K","L","-"],
+    ["Z","X","C","V","B","N","M",".",",","/"],
+    ["0","1","2","3","4","5","6","7","8","9"],
+    ["SHIFT", "SPACE", "DEL", "CLEAR"]
+  ];
+  var html = "";
+  for (var r = 0; r < rows.length; r++) {
+    html += "<div class=\"kb-row\" data-sub=\"rename\" data-srow=\"" + r + "\">";
+    for (var c = 0; c < rows[r].length; c++) {
+      var ch = rows[r][c];
+      if (ch === "SHIFT") {
+        html += "<button type=\"button\" class=\"kb-btn wide\" onclick=\"kbShift()\">" + (kbUpper ? "Shift: ABC" : "Shift: abc") + "</button>";
+      } else if (ch === "SPACE") {
+        html += "<button type=\"button\" class=\"kb-btn wide\" onclick=\"kbKey(' ')\">Space</button>";
+      } else if (ch === "DEL") {
+        html += "<button type=\"button\" class=\"kb-btn wide\" onclick=\"kbDel()\">&#9003; Delete</button>";
+      } else if (ch === "CLEAR") {
+        html += "<button type=\"button\" class=\"kb-btn wide\" onclick=\"kbClear()\">Clear</button>";
+      } else {
+        var disp = kbUpper ? ch : ch.toLowerCase();
+        var arg = disp === "'" ? "\\'" : disp;
+        html += "<button type=\"button\" class=\"kb-btn\" onclick=\"kbKey('" + arg + "')\">" + disp + "</button>";
+      }
+    }
+    html += "</div>";
+  }
+  document.getElementById("kb-container").innerHTML = html;
+}
+
+function kbKey(ch) {
+  var inp = document.getElementById("rename-input");
+  if (inp.value.length < 48) inp.value += ch;
+}
+function kbDel() {
+  var inp = document.getElementById("rename-input");
+  inp.value = inp.value.substring(0, Math.max(0, inp.value.length - 1));
+}
+function kbClear() { document.getElementById("rename-input").value = ""; }
+function kbShift() {
+  kbUpper = !kbUpper;
+  var pr = focusR, pc = focusC;
+  buildKeyboard();
+  buildGridForContainer("#rename-modal [data-sub='rename']", "data-sub", null);
+  focusR = Math.min(pr, btnGrid.length - 1);
+  focusC = Math.min(pc, btnGrid[focusR].length - 1);
+  btnGrid[focusR][focusC].focus();
+}
+
+function openRenameModal() {
+  subModalOpen = "rename";
+  if (idleTimer) { clearTimeout(idleTimer); idleTimer = null; }
+  document.getElementById("rename-input").value = getMasjidName();
+  buildKeyboard();
+  document.getElementById("rename-modal").className = "modal-backdrop sub-layer open";
+  buildGridForContainer("#rename-modal [data-sub='rename']", "data-sub", null);
+  focusR = 0; focusC = 0;
+  if (btnGrid[0] && btnGrid[0][0]) btnGrid[0][0].focus();
+}
+
+function saveMasjidName() {
+  var val = document.getElementById("rename-input").value.replace(/^\s+|\s+$/g, "");
+  if (val.length > 0) manualOverrides.masjidName = val;
+  else delete manualOverrides.masjidName;
+  saveManualOverrides();
+  closeSubModal();
+  render();
+}
+
+function resetMasjidName() {
+  delete manualOverrides.masjidName;
+  saveManualOverrides();
+  closeSubModal();
+  render();
+}
+
+/* ---------- SUB-MODAL: SET ENGLISH DATE & TIME ---------- */
+var dtState = { year: 2027, month: 0, day: 1, hour12: 12, min: 0, isPM: false };
+
+function daysInMonth(y, m0) { return new Date(y, m0 + 1, 0).getDate(); }
+
+function renderDTUI() {
+  var maxD = daysInMonth(dtState.year, dtState.month);
+  if (dtState.day > maxD) dtState.day = maxD;
+  document.getElementById("dt-day").innerHTML = pad2(dtState.day);
+  document.getElementById("dt-month").innerHTML = MONTHS[dtState.month];
+  document.getElementById("dt-year").innerHTML = dtState.year;
+  document.getElementById("dt-hour").innerHTML = pad2(dtState.hour12);
+  document.getElementById("dt-min").innerHTML = pad2(dtState.min);
+  document.getElementById("dt-ampm-btn").innerHTML = dtState.isPM ? "PM" : "AM";
+  document.getElementById("dt-preview").innerHTML =
+    pad2(dtState.day) + " " + MONTHS[dtState.month] + " " + dtState.year + "  &bull;  " +
+    dtState.hour12 + ":" + pad2(dtState.min) + " " + (dtState.isPM ? "PM" : "AM");
+}
+
+function adjDT(part, delta) {
+  if (part === "day") {
+    var maxD = daysInMonth(dtState.year, dtState.month);
+    dtState.day = ((dtState.day - 1 + delta + maxD) % maxD) + 1;
+  } else if (part === "month") {
+    dtState.month = (dtState.month + delta + 12) % 12;
+  } else if (part === "year") {
+    dtState.year = Math.max(2020, Math.min(2060, dtState.year + delta));
+  } else if (part === "hour") {
+    dtState.hour12 = ((dtState.hour12 - 1 + delta + 12) % 12) + 1;
+  } else if (part === "min") {
+    dtState.min = (dtState.min + delta + 60) % 60;
+  } else if (part === "ampm") {
+    dtState.isPM = !dtState.isPM;
+  }
+  renderDTUI();
+}
+
+function openDateTimeModal() {
+  subModalOpen = "datetime";
+  if (idleTimer) { clearTimeout(idleTimer); idleTimer = null; }
+  var now = getNow();
+  var h24 = now.getHours();
+  dtState = {
+    year: now.getFullYear(),
+    month: now.getMonth(),
+    day: now.getDate(),
+    isPM: h24 >= 12,
+    hour12: (h24 % 12 === 0) ? 12 : (h24 % 12),
+    min: now.getMinutes()
+  };
+  renderDTUI();
+  document.getElementById("datetime-modal").className = "modal-backdrop sub-layer open";
+  buildGridForContainer("#datetime-modal [data-sub='datetime']", "data-sub", null);
+  focusR = 0; focusC = 0;
+  if (btnGrid[0] && btnGrid[0][0]) btnGrid[0][0].focus();
+}
+
+function saveDateTime() {
+  var h24 = dtState.hour12 % 12;
+  if (dtState.isPM) h24 += 12;
+  var target = new Date(dtState.year, dtState.month, dtState.day, h24, dtState.min, 0, 0);
+  manualOverrides.clockOffsetMs = target.getTime() - new Date().getTime();
+  saveManualOverrides();
+  clearScheduleCache();
+  firedEvents = {};
+  isInitialLoad = true;
+  closeSubModal();
+  render();
+}
+
+function resetClockToTV() {
+  delete manualOverrides.clockOffsetMs;
+  saveManualOverrides();
+  clearScheduleCache();
+  firedEvents = {};
+  isInitialLoad = true;
+  closeSubModal();
+  render();
+}
+
+function closeSubModal() {
+  subModalOpen = null;
+  document.getElementById("rename-modal").className = "modal-backdrop sub-layer";
+  document.getElementById("datetime-modal").className = "modal-backdrop sub-layer";
+  refreshModalValues();
+  rebuildMainGrid();
+  var btn = document.getElementById("tab-btn-" + activeTab);
+  if (btn) btn.focus();
+  resetIdleTimer();
+}
+
+/* ---------- BACK & D-PAD HANDLER ---------- */
+function handleBackPress() {
+  if (previewMode) { closePreviewIfActive(); return "handled"; }
+  if (subModalOpen) { closeSubModal(); return "handled"; }
+  if (modalOpen) { closeModal(); return "handled"; }
+  return "exit";
+}
+
 document.onkeydown = function (e) {
   e = e || window.event;
   var code = e.keyCode || e.which;
+
+  if (previewMode) {
+    if (code === 13 || code === 27 || code === 32) {
+      if (e.preventDefault) e.preventDefault();
+      closePreviewIfActive();
+    }
+    return;
+  }
 
   if (!modalOpen) {
     if (code === 13 || code === 48 || code === 82 || code === 409) {
@@ -1069,6 +2170,12 @@ document.onkeydown = function (e) {
       openModal();
     }
     return;
+  }
+
+  // Let native text input receive typing when focused
+  if (subModalOpen === "rename" && document.activeElement && document.activeElement.id === "rename-input") {
+    if (code === 27) { closeSubModal(); return; }
+    if (code !== 38 && code !== 40) return;
   }
 
   resetIdleTimer();
@@ -1093,17 +2200,14 @@ document.onkeydown = function (e) {
     btnGrid[focusR][focusC].focus();
   } else if (code === 13 || code === 32) {
     if (e.preventDefault) e.preventDefault();
-    if (btnGrid[focusR] && btnGrid[focusR][focusC]) {
-      btnGrid[focusR][focusC].click();
-    }
+    if (btnGrid[focusR] && btnGrid[focusR][focusC]) btnGrid[focusR][focusC].click();
   } else if (code === 27) {
     if (e.preventDefault) e.preventDefault();
-    closeModal();
+    handleBackPress();
   }
 };
 
 initStorage();
-buildButtonGrid();
 render();
 setInterval(render, 1000);
 </script>
